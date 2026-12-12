@@ -1,6 +1,6 @@
 const FIXED_ROOM = "Tallk Servers";
-const DEFAULT_BROKER = "test.mosquitto.org";
-const WS_BROKER_URL = "wss://test.mosquitto.org:8081/mqtt";
+const DEFAULT_BROKER = "broker.hivemq.com";
+const WS_BROKER_URL = "wss://broker.hivemq.com:8081/mqtt";
 const AUDIO_SAMPLE_RATE = 16000;
 const AUDIO_CHANNELS = 1;
 const AUDIO_BLOCKSIZE = 2048;
